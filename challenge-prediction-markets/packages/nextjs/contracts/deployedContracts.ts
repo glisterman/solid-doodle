@@ -7,7 +7,7 @@ import { GenericContractsDeclaration } from "~~/utils/scaffold-eth/contract";
 const deployedContracts = {
   11155111: {
     PredictionMarket: {
-      address: "0x16c30bc7cd1bdc747c7f6089df40674b8a2a3df7",
+      address: "0xbf157adab0535999a334a7b3c1d80a27359421cd",
       abi: [
         {
           inputs: [
@@ -793,10 +793,10 @@ const deployedContracts = {
         renounceOwnership: "npm/@openzeppelin/contracts@5.7.0/access/Ownable.sol",
         transferOwnership: "npm/@openzeppelin/contracts@5.7.0/access/Ownable.sol",
       },
-      deployedOnBlock: 12131084,
+      deployedOnBlock: 12244014,
     },
     PredictionMarketTokenNo: {
-      address: "0x15e1Dbf32d0453249Fc144b03f5767afCe34C17B",
+      address: "0xcF031952Baa2B98c04cEa6bCD2C524e7C87AF0e8",
       abi: [
         {
           inputs: [
@@ -1213,7 +1213,7 @@ const deployedContracts = {
       inheritedFunctions: {},
     },
     PredictionMarketTokenYes: {
-      address: "0xAa3824251DdAE88e7ebbaeaC70335Affb3Eb8108",
+      address: "0x21b5dd45F44BFE1cbd3f9bca7d2558ee56b04C7b",
       abi: [
         {
           inputs: [
